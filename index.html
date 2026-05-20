@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>US Electricity Cost Explorer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>&#9889; US Electricity Cost Explorer</h1>
+  <p class="subtitle">Interactive map of residential electricity prices per kWh across all 50 states</p>
+  <span class="price-date">Data: EIA &middot; 2026</span>
+</header>
+<div class="legend-bar">
+  <div class="legend-item"><span class="swatch red"></span> Top 10 Highest Cost</div>
+  <div class="legend-item"><span class="swatch yellow"></span> Middle 30 States</div>
+  <div class="legend-item"><span class="swatch green"></span> Top 10 Lowest Cost</div>
+  <div class="legend-item" style="margin-left:1rem;font-weight:400;color:#64748b;font-size:0.75rem">Click any state for details</div>
+</div>
+<div id="root" style="min-height:100vh;padding:1rem;max-width:1200px;margin:0 auto;">
+  <p style="text-align:center;color:#64748b;padding:2rem;">Loading interactive map...</p>
+</div>
+<footer class="site-footer">
+  <p>Data: EIA &middot; <a href="https://github.com/yourusername/electricity-map" target="_blank">View Source on GitHub</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
